@@ -322,3 +322,15 @@ video.video{width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radi
   .region{padding:10px 0 36px}
   .region .node{left:-28px;top:14px}
 }
+
+/* Warm, colourful top for the Kit page, echoing the Ambient Rogue glow */
+.warm-top{background:radial-gradient(ellipse 55% 90% at 85% 10%,#5A2C0E 0%,#2A1608 40%,transparent 75%),radial-gradient(ellipse 40% 60% at 5% 100%,#3A1D0A 0%,transparent 70%)}
+.warm-top .intro{border-bottom-color:rgba(240,160,64,.25)}
+.warm-top .intro h1{color:var(--accent)}
+.kit-photo{position:relative}
+.kit-photo .kit-badge{position:absolute;left:calc(max(20px,4vw) + 18px);bottom:18px;width:clamp(64px,9vw,96px);height:auto;border-radius:50%;z-index:1;box-shadow:0 0 0 2px rgba(0,0,0,.6),0 0 30px 8px rgba(240,140,40,.45)}
+.warm-top{position:relative;background:none}
+.warm-top::before{content:"";position:absolute;inset:0 0 -120px;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse 55% 75% at 85% 12%,#5A2C0E 0%,#2A1608 45%,transparent 80%),radial-gradient(ellipse 35% 50% at 0% 70%,#3A1D0A 0%,transparent 75%);
+  -webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+main{position:relative;z-index:0}
