@@ -28,13 +28,22 @@
   });
   mark(0);
 
-  const delay = parseInt(deck.dataset.auto || '0', 10);
+  // Each slide stays up long enough to read comfortably: at least 10 seconds, longer for longer text.
+  const base = parseInt(deck.dataset.auto || '0', 10);
+  const readTime = el => Math.max(10000, el.textContent.trim().split(/\s+/).length * 420);
   let timer = null, paused = false;
-  const start = () => { if (delay && !still && !timer) timer = setInterval(() => { if (!paused && !document.hidden) go(current + 1); }, delay); };
-  const stop = () => { clearInterval(timer); timer = null; };
-  function restart() { stop(); start(); }
+  const schedule = () => {
+    clearTimeout(timer);
+    if (!base || still) return;
+    timer = setTimeout(function tick() {
+      if (paused || document.hidden) { timer = setTimeout(tick, 1000); return; }
+      go(current + 1);
+      timer = setTimeout(tick, readTime(slides[(current + 1) % slides.length]));
+    }, readTime(slides[current]));
+  };
+  function restart() { schedule(); }
   ['mouseenter', 'focusin', 'touchstart'].forEach(ev => deck.addEventListener(ev, () => { paused = true; }, { passive: true }));
   ['mouseleave', 'focusout'].forEach(ev => deck.addEventListener(ev, () => { paused = false; }));
   deck.addEventListener('touchend', () => { setTimeout(() => { paused = false; }, 4000); }, { passive: true });
-  start();
+  schedule();
 }
