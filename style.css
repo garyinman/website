@@ -479,3 +479,18 @@ main > .deck{padding-top:64px;padding-bottom:16px}
 .stage-inner > *{min-width:0}
 .hero-deck,.hero-deck .slides{min-width:0;width:100%}
 body{overflow-x:clip}
+
+/* Hero story: no cards or counters, just text beside a thin amber line, with quiet controls */
+.hero-deck .slides{border-radius:0}
+.hero-deck .slide{background:none;border:0;border-left:2px solid rgba(240,160,64,.55);border-radius:0;min-height:clamp(240px,28vh,300px);align-items:center}
+.hero-deck .slide:nth-child(even){background:none}
+.hero-deck .slide-inner{padding:0 0 0 28px}
+.hero-deck .slide h2{font-size:1.05rem;letter-spacing:.06em;color:var(--accent);margin-bottom:12px}
+.hero-deck .slide.keep h2{letter-spacing:0;font-size:1.15rem}
+.hero-deck .slide p{font-size:clamp(1.15rem,1.55vw,1.4rem);line-height:1.6;color:var(--stage-ink)}
+.hero-deck .slide-link{font-size:1rem;margin-top:14px}
+.hero-deck .deck-nav{justify-content:flex-start;padding-left:28px;gap:14px;margin-top:18px}
+.hero-deck .deck-nav .prev,.hero-deck .deck-nav .next{width:34px;height:34px;border:0;background:none;color:var(--stage-muted);font-size:1.5rem}
+.hero-deck .deck-nav .prev:hover:not(:disabled),.hero-deck .deck-nav .next:hover:not(:disabled){color:var(--accent)}
+.hero-deck .dots button{width:7px;height:7px;background:rgba(255,255,255,.25)}
+.hero-deck .dots button[aria-current="true"]{background:var(--accent)}
