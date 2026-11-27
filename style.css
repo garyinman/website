@@ -516,3 +516,6 @@ body{overflow-x:clip}
 .quals{list-style:none;padding:0!important;display:flex;flex-wrap:wrap;gap:8px}
 .quals li{margin:0!important;padding:6px 14px;border:1px solid rgba(240,160,64,.35);border-radius:999px;font-size:.98rem}
 @media (max-width:760px){.trio{grid-template-columns:1fr}}
+.trio .balance{grid-column:1/-1;border-top:0;background:none;padding:18px 4px 10px}
+.trio .balance p{max-width:46rem;font-size:1.15rem;line-height:1.65;margin:0 0 .6em}
+.trio .balance strong{color:var(--accent);font-weight:500}
