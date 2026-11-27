@@ -451,3 +451,5 @@ main{position:relative;z-index:0}
 .hero-quote p{font-size:clamp(1.5rem,2.2vw,2rem);line-height:1.3}
 .hero-quote p{font-size:clamp(1.65rem,2.5vw,2.25rem)}
 .hero-quote p + p{margin-top:.8em}
+/* Quote in Spectral italic: calmer and far easier to read at length than the display italic */
+.hero-quote p{font-family:"Spectral",Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(1.35rem,2vw,1.8rem);line-height:1.5;letter-spacing:0}
