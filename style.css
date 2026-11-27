@@ -299,3 +299,7 @@ video.video{width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radi
 .kit-tile h3{font-size:2rem;font-weight:500;text-transform:uppercase;margin:0 0 6px}
 .kit-tile .kit-what{color:var(--accent);font-size:.98rem;line-height:1.45;margin:0 0 16px}
 .kit-tile p{margin:0;line-height:1.65}
+.kit-intro{max-width:72rem;margin:0 auto;padding:36px max(20px,4vw) 0}
+.kit-intro p{max-width:40rem;font-size:1.2rem;line-height:1.65}
+.kit-intro p:first-child{font-size:1.4rem;line-height:1.5;color:var(--ink)}
+.kit-intro p:last-child{margin-bottom:0;color:var(--muted)}
