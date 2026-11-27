@@ -213,3 +213,21 @@ video.video{width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radi
 .p-note{grid-column:1/-1;color:var(--muted);font-size:.95rem;line-height:1.45;margin-top:-2px}
 .reading .lang-h{font-size:1.5rem;font-weight:500;margin:44px 0 14px}
 .reading.people{border-top:1px solid var(--line)}
+
+/* Songs page panes: the note and the background as two collapsible panels under the meaning band */
+.panes{max-width:44rem;margin:0 auto;padding:64px max(20px,4vw) 80px;display:grid;gap:14px}
+.pane{border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.pane[open]{border-color:rgba(240,160,64,.35)}
+.pane summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px}
+.pane summary::-webkit-details-marker{display:none}
+.pane summary h2{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:500;margin:0}
+.pane summary::after{content:"";flex:none;width:12px;height:12px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+.pane[open] summary::after{transform:rotate(-135deg) translateY(-3px)}
+.pane summary:hover h2{color:var(--accent)}
+.pane-body{padding:0 26px 26px}
+.pane-body p{font-size:1.1rem;line-height:1.75}
+.pane-body .first{font-size:1.35rem;line-height:1.5;color:var(--ink)}
+.pane-body .lang-h{font-size:1.4rem;font-weight:500;margin:36px 0 12px}
+.pane-body .guest{color:var(--muted);font-size:1rem;border-top:1px solid var(--line);padding-top:20px;margin:28px 0 0}
+.pane-body p:last-child{margin-bottom:0}
+@media (prefers-reduced-motion:reduce){.pane summary::after{transition:none}}
