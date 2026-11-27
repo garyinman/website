@@ -113,3 +113,8 @@ p{margin:0 0 1.1em}
 
 .contact .insta{display:block;margin-top:18px;color:var(--muted)}
 .prose strong{color:var(--ink);font-weight:500}
+
+/* Placeholder drum head until the Ambient Rogue logo or a real photo arrives: a lit skin with a wooden rim */
+.drumhead.skin{background:
+  radial-gradient(circle at 46% 40%,#F9D9A0 0%,#F0A040 28%,#B8682E 58%,#4A2610 82%,#1A0D05 100%)}
+.drumhead.skin::before{content:"";position:absolute;inset:7%;border-radius:50%;border:1px solid rgba(255,230,190,.25)}
