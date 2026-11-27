@@ -386,3 +386,13 @@ main{position:relative;z-index:0}
 /* Two rows of regions: drop the route line and nodes, the colours carry the west-to-east order */
 .region-tiles{padding-top:0;padding-left:0;margin-top:18px}
 .region-tiles::before,.t-region::before{display:none}
+/* Alternate light tiles with black titles and dark tiles with white titles */
+.t-region.r1 a{background:radial-gradient(circle at 85% 15%,#F6B27A 0%,#E07F45 50%,#B4552A 100%);color:#000}
+.t-region.r2 a{background:radial-gradient(circle at 85% 15%,#6E5530 0%,#3E2D18 55%,#1E150B 100%);color:var(--stage-ink)}
+.t-region.r3 a{background:radial-gradient(circle at 85% 15%,#FFC46E 0%,#F0A040 50%,#C7742F 100%);color:#000}
+.t-region.r4 a{background:radial-gradient(circle at 85% 15%,#A65A24 0%,#6E3517 55%,#2E1508 100%);color:var(--stage-ink)}
+.t-region.r5 a{background:radial-gradient(circle at 85% 15%,#F2A68C 0%,#D46A4E 50%,#9C3A28 100%);color:#000}
+.t-region.r1 a:hover,.t-region.r3 a:hover,.t-region.r5 a:hover{color:#000}
+.t-region.r2 a:hover,.t-region.r4 a:hover{color:var(--stage-ink)}
+.t-region .ts{opacity:1}
+.t-region.r1 .tt,.t-region.r3 .tt,.t-region.r5 .tt{font-weight:500}
