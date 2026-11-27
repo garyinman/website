@@ -412,3 +412,5 @@ main{position:relative;z-index:0}
 .site-head .emblem{width:60px;height:auto;flex:none}
 .on-stage .site-head .name{display:none}
 .site-head .emblem{width:76px}
+.variants{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.variants li{font-family:var(--display);font-size:1.1rem;padding:6px 14px;border:1px solid rgba(240,160,64,.35);border-radius:999px;color:var(--ink)}
