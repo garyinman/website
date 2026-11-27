@@ -25,14 +25,52 @@
   <nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="music.html" aria-current="page">Music</a></li><li><a href="kit.html">Kit</a></li><li><a href="ideas.html">Ideas</a></li><li><a href="lessons.html">Lessons</a></li></ul></nav>
 </header>
 <main id="main">
-<div class="intro"><p class="back"><a href="music.html">Music</a></p><h1 class="keep-case">Songs in Kanien’kéha</h1><p class="lede">Songs in the Mohawk language, with Native American percussion.</p></div>
-<section class="section"><h2>Listen</h2><div class="prose"><ul class="tracks"><li><span class="t">Slide Plains Blues</span><span class="d">3:25</span><audio controls preload="none" src="media/slide-plains-blues.mp3"></audio></li><li><span class="t">Onkwa’nikòn:ra</span><span class="d">2:25</span><audio controls preload="none" src="media/onkwa-nikon.mp3"></audio></li></ul></div></section>
-<section class="section"><h2>About these songs</h2><div class="prose">
-<p>I write and perform songs in Kanien’kéha, the Mohawk language, using Native American percussion. I come to this as a guest, with deep respect for the Kanien’kehá:ka (Mohawk) Nation and its legacy.</p>
-<p>What first drew me to this music was its freedom: improvisation that responds to the moment, and the beauty of a ceremonial drum played with spirit and intent. I'll admit, too, that I was drawn to a style my voice could carry, moving from something close to a whisper to brief moments of impact.</p>
-<p>These songs try to bring the spirit and essence of that musicality together with the shape of a more rounded musical piece. I can't claim to represent the spiritual meaning behind the tradition, or to honour it fully. What I can offer is deep respect, and music made with care.</p></div></section>
-<section class="section"><h2>Onkwa’nikòn:ra</h2><div class="prose">
-<p>Onkwa’nikòn:ra means “our minds”. It comes from the Thanksgiving Address, the words spoken before all else, where each greeting closes with the line: now our minds are one.</p></div></section>
+
+<section class="songs-hero" aria-labelledby="songs-title">
+  <div class="songs-hero-inner">
+    <div class="songs-head">
+      <p class="back"><a href="music.html">Music</a></p>
+      <h1 id="songs-title">Songs in Kanien’kéha</h1>
+      <p class="lede">Songs in the Mohawk language, with Native American percussion. Headphones advised.</p>
+    </div>
+    <ol class="players">
+      <li class="player" data-src="media/slide-plains-blues.mp3">
+        <button class="play" type="button" aria-label="Play Slide Plains Blues"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+        <div class="p-body">
+          <span class="p-title">Slide Plains Blues</span>
+          <input class="p-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Position in Slide Plains Blues">
+          <span class="p-time"><span class="cur">0:00</span> / 3:25</span>
+        </div>
+      </li>
+      <li class="player" data-src="media/onkwa-nikon.mp3">
+        <button class="play" type="button" aria-label="Play Onkwa’nikòn:ra"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+        <div class="p-body">
+          <span class="p-title">Onkwa’nikòn:ra</span>
+          <input class="p-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Position in Onkwa’nikòn:ra">
+          <span class="p-time"><span class="cur">0:00</span> / 2:25</span>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="reading" aria-labelledby="about-songs">
+  <h2 id="about-songs">About these songs</h2>
+  <p class="first">What first drew me to this music was its freedom: improvisation that responds to the moment, and the beauty of a ceremonial drum played with spirit and intent.</p>
+  <p>I'll admit, too, that I was drawn to a style my voice could carry, moving from something close to a whisper to brief moments of impact.</p>
+  <p>These songs try to bring the spirit and essence of that musicality together with the shape of a more rounded musical piece. I can't claim to represent the spiritual meaning behind the tradition, or to honour it fully. What I can offer is deep respect, and music made with care.</p>
+  <p class="guest">I come to Kanien’kéha, the Mohawk language, as a guest, with deep respect for the Kanien’kehá:ka (Mohawk) Nation and its legacy.</p>
+</section>
+
+<section class="meaning" aria-labelledby="meaning-word">
+  <div class="meaning-inner">
+    <h2 id="meaning-word">Onkwa’nikòn:ra</h2>
+    <p class="gloss">means “our minds”</p>
+    <p class="phrase">Now our minds are one.</p>
+    <p class="source">The words come from the Thanksgiving Address, the words spoken before all else, where each greeting closes with this line.</p>
+  </div>
+</section>
+<script src="player.js" defer></script>
 </main>
 <section class="contact" aria-labelledby="contact-title">
   <div class="contact-inner">

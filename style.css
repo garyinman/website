@@ -171,3 +171,42 @@ video.video{width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radi
 
 .kit-photo{max-width:72rem;margin:0 auto;padding:40px max(20px,4vw) 0}
 .kit-photo img{width:100%;border-radius:4px}
+
+/* Songs page: warm opening with large players, a reading column, then the meaning of Onkwa’nikòn:ra as a full-width feature */
+.songs-hero{background:radial-gradient(ellipse 70% 90% at 80% 10%,#3A1E0B 0%,#160C05 55%,var(--paper) 100%);border-bottom:1px solid var(--line)}
+.songs-hero-inner{max-width:72rem;margin:0 auto;padding:56px max(20px,4vw) 72px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px 64px;align-items:end}
+.songs-head h1{font-size:clamp(2.8rem,6vw,5.2rem);font-weight:500;line-height:.98}
+.songs-head .lede{font-size:1.2rem;color:var(--muted);margin-top:20px;max-width:28rem}
+.players{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.player{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;padding:18px 22px 18px 18px;background:rgba(0,0,0,.35);border:1px solid rgba(240,160,64,.22);border-radius:6px;transition:border-color .2s,box-shadow .2s}
+.player.is-playing{border-color:rgba(240,160,64,.7);box-shadow:0 0 50px 4px rgba(240,140,40,.16)}
+.play{width:56px;height:56px;border-radius:50%;border:0;background:var(--accent);color:#1A0E03;display:grid;place-items:center;cursor:pointer}
+.play:hover{filter:brightness(1.1)}
+.play svg{width:24px;height:24px;fill:currentColor}
+.play .i-pause,.is-playing .play .i-play{display:none}
+.is-playing .play .i-pause{display:inline}
+.p-body{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center}
+.p-title{font-family:var(--display);font-size:1.6rem;line-height:1.1;grid-column:1/-1}
+.p-time{color:var(--muted);font-size:.9rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.p-seek{-webkit-appearance:none;appearance:none;width:100%;height:24px;background:transparent;cursor:pointer;margin:0;--pct:0%}
+.p-seek::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(to right,var(--accent) var(--pct),rgba(255,255,255,.18) var(--pct))}
+.p-seek::-moz-range-track{height:4px;border-radius:2px;background:rgba(255,255,255,.18)}
+.p-seek::-moz-range-progress{height:4px;border-radius:2px;background:var(--accent)}
+.p-seek::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:var(--ink);margin-top:-5px}
+.p-seek::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:50%;background:var(--ink)}
+
+.reading{max-width:40rem;margin:0 auto;padding:80px max(20px,4vw) 72px}
+.reading h2{font-size:clamp(1.8rem,3vw,2.4rem);font-weight:500;margin-bottom:28px}
+.reading p{font-size:1.15rem;line-height:1.75}
+.reading .first{font-size:1.45rem;line-height:1.5;color:var(--ink)}
+.reading .guest{color:var(--muted);font-size:1rem;border-top:1px solid var(--line);padding-top:22px;margin-top:32px}
+
+.meaning{background:radial-gradient(circle at 50% 120%,#4A2610 0%,#1A0D05 55%,#000 100%);text-align:center;border-top:1px solid var(--line)}
+.meaning-inner{max-width:52rem;margin:0 auto;padding:96px max(20px,4vw)}
+.meaning h2{font-size:clamp(2rem,4vw,3rem);font-weight:500;text-transform:none;color:var(--accent)}
+.meaning .gloss{color:var(--stage-muted);margin:6px 0 34px}
+.meaning .phrase{font-family:var(--display);font-size:clamp(2.6rem,7vw,5.4rem);line-height:1;text-transform:uppercase;color:var(--stage-ink);margin:0 0 34px}
+.meaning .source{color:var(--stage-muted);max-width:32rem;margin:0 auto;font-size:1rem}
+
+@media (max-width:820px){.songs-hero-inner{grid-template-columns:1fr;padding-top:36px}}
+@media (prefers-reduced-motion:reduce){.player{transition:none}}
