@@ -448,3 +448,4 @@ main{position:relative;z-index:0}
 .fam-row .mine a{color:var(--accent)}
 .mine-label{margin:16px 0 0;font-size:.9rem;color:var(--muted)}
 .fam-row .variants{margin-top:8px}
+.hero-quote p{font-size:clamp(1.5rem,2.2vw,2rem);line-height:1.3}
