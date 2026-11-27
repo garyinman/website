@@ -84,7 +84,7 @@ p{margin:0 0 1.1em}
 .kit dd{margin:.35em 0 0}
 
 /* Video slot and photos */
-.video{aspect-ratio:16/9;background:radial-gradient(circle at 50% 45%,#2A1A0C,#000 70%);border:1px solid var(--line);color:var(--stage-muted);display:grid;place-items:center;text-align:center;padding:24px;border-radius:4px}
+.video-old{aspect-ratio:16/9;background:radial-gradient(circle at 50% 45%,#2A1A0C,#000 70%);border:1px solid var(--line);color:var(--stage-muted);display:grid;place-items:center;text-align:center;padding:24px;border-radius:4px}
 .video p{margin:0;font-family:var(--display);font-size:2rem;text-transform:uppercase;color:var(--stage-ink)}
 .video small{display:block;font-family:var(--body);font-size:.9rem;color:var(--stage-muted);margin-top:6px}
 .photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
@@ -118,3 +118,16 @@ p{margin:0 0 1.1em}
 .drumhead.logo{box-shadow:0 0 90px 24px rgba(240,140,40,.30),0 0 220px 60px rgba(184,104,46,.18)}
 .drumhead.logo::after{display:none}
 .drumhead.logo img{filter:none;object-position:50% 50%}
+
+/* Vertical video beside its notes; native players in the site's dark scheme */
+.prose:has(.media-pair){max-width:none}
+.media-pair{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:32px;align-items:start;max-width:52rem}
+video.video{width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radius:6px;border:1px solid var(--line);box-shadow:0 0 60px 6px rgba(240,140,40,.12)}
+.media-pair h3{margin-top:0}
+.tracks{list-style:none;margin:20px 0 0;padding:0;max-width:var(--measure)}
+.tracks li{display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding:14px 0;border-top:1px solid var(--line)}
+.tracks li:last-child{border-bottom:1px solid var(--line)}
+.tracks .t{font-family:var(--display);font-size:1.35rem;line-height:1.2}
+.tracks .d{color:var(--muted);font-variant-numeric:tabular-nums;align-self:center}
+.tracks audio{grid-column:1/-1;width:100%;height:40px}
+@media (max-width:640px){.media-pair{grid-template-columns:1fr}.media-pair video{max-width:320px}}
