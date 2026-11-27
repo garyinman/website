@@ -494,3 +494,6 @@ body{overflow-x:clip}
 .hero-deck .deck-nav .prev:hover:not(:disabled),.hero-deck .deck-nav .next:hover:not(:disabled){color:var(--accent)}
 .hero-deck .dots button{width:7px;height:7px;background:rgba(255,255,255,.25)}
 .hero-deck .dots button[aria-current="true"]{background:var(--accent)}
+.hero-deck .quote-slide blockquote{margin:0}
+.hero-deck .quote-slide blockquote p{font-size:clamp(1.3rem,1.9vw,1.65rem);line-height:1.45}
+.hero-deck .cite{margin-top:14px!important;font-size:.98rem!important;color:var(--stage-muted)!important}
