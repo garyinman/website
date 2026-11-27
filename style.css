@@ -365,3 +365,24 @@ main{position:relative;z-index:0}
 .t-region .ts{font-family:var(--display);font-size:1.15rem;color:var(--accent);opacity:1}
 @media (max-width:760px){.region-tiles{grid-template-columns:1fr;padding-top:0;padding-left:30px}.region-tiles::before{left:7px;right:auto;top:20px;bottom:20px;width:2px;height:auto;background:rgba(240,160,64,.6)}.t-region::before{left:-30px;top:22px}}
 @media (max-width:480px){.inst-tiles{grid-template-columns:1fr}.inst-tiles .t-frame{grid-row:span 1;min-height:200px}}
+
+/* Region tiles as bold coloured blocks, warming from west to east */
+.inst-tiles .t-kit{grid-column:1/-1;grid-row:span 2;min-height:300px}
+.region-tiles{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(190px,auto)}
+.region-tiles .t-region{grid-column:span 2}
+.region-tiles .t-region:nth-child(n+4){grid-column:span 3}
+.t-region a{border:0}
+.t-region .tt{font-size:2rem}
+.t-region .ts{font-size:1.2rem;opacity:.95;max-width:none}
+.t-region.r1 a{background:radial-gradient(circle at 85% 15%,#C0612A 0%,#7A3416 50%,#3A170A 100%)}
+.t-region.r2 a{background:radial-gradient(circle at 85% 15%,#8A6A3A 0%,#4E3A20 55%,#241A0F 100%)}
+.t-region.r3 a{background:radial-gradient(circle at 85% 15%,#F0A040 0%,#B8682E 50%,#5C2A0F 100%);color:#1A0E03}
+.t-region.r4 a{background:radial-gradient(circle at 85% 15%,#D88A3A 0%,#8A4A1F 55%,#3A1D0A 100%)}
+.t-region.r5 a{background:radial-gradient(circle at 85% 15%,#A0432C 0%,#5E2216 55%,#2A0E08 100%)}
+.t-region .ts{color:inherit}
+.t-region.r3 a:hover{color:#1A0E03}
+.fam-row p a{color:var(--accent)}
+@media (max-width:760px){.region-tiles{grid-template-columns:1fr}.region-tiles .t-region,.region-tiles .t-region:nth-child(n+4){grid-column:auto}}
+/* Two rows of regions: drop the route line and nodes, the colours carry the west-to-east order */
+.region-tiles{padding-top:0;padding-left:0;margin-top:18px}
+.region-tiles::before,.t-region::before{display:none}
