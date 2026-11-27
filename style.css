@@ -396,3 +396,19 @@ main{position:relative;z-index:0}
 .t-region.r2 a:hover,.t-region.r4 a:hover{color:var(--stage-ink)}
 .t-region .ts{opacity:1}
 .t-region.r1 .tt,.t-region.r3 .tt,.t-region.r5 .tt{font-weight:500}
+
+/* Home hero: the circle now fades slowly between real photos of the range, with the Ambient Rogue logo as a small signature */
+.hero-brand{position:relative}
+.drumhead.fade{background:#000}
+.drumhead.fade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);opacity:0;animation:hero-cycle 18s infinite}
+.drumhead.fade img:nth-child(1){animation-delay:0s}
+.drumhead.fade img:nth-child(2){animation-delay:6s}
+.drumhead.fade img:nth-child(3){animation-delay:12s}
+@keyframes hero-cycle{0%{opacity:0}6%{opacity:1}33%{opacity:1}40%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.drumhead.fade img{animation:none}.drumhead.fade img:first-child{opacity:1}}
+.hero-badge{position:absolute;left:4%;bottom:4%;width:clamp(72px,9vw,110px);height:auto;border-radius:50%;z-index:2;box-shadow:0 0 0 3px #000,0 0 34px 10px rgba(240,140,40,.45)}
+/* Small line-drawn emblem (frame drum, darbuka, djembe, cajón) beside the name in the header */
+.site-head .name{flex-direction:row;align-items:center;gap:12px}
+.site-head .emblem{width:60px;height:auto;flex:none}
+.on-stage .site-head .name{display:none}
+.site-head .emblem{width:76px}

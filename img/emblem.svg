@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 96" fill="none" stroke="#F0A040" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Frame drum, darbuka, djembe and cajón</title>
+  <!-- frame drum, face on -->
+  <circle cx="42" cy="50" r="33"/>
+  <circle cx="42" cy="50" r="26" stroke-width="1.6" opacity=".7"/>
+  <!-- darbuka: rounded goblet, slim neck, flared foot -->
+  <ellipse cx="102" cy="22" rx="14" ry="4"/>
+  <path d="M88 22C82 30 79 45 97 56V68C97 76 92 80 89 84H115C112 80 107 76 107 68V56C125 45 122 30 116 22"/>
+  <!-- djembe: wide bowl, lacing, waisted foot -->
+  <ellipse cx="160" cy="18" rx="22" ry="5"/>
+  <path d="M138 18c0 16 8 28 15 34l-4 30h22l-4-30c7-6 15-18 15-34"/>
+  <path d="M145 24l8 26M175 24l-8 26M160 23v28" stroke-width="1.6" opacity=".7"/>
+  <!-- cajón: box with round sound port -->
+  <rect x="198" y="26" width="34" height="58" rx="2"/>
+  <circle cx="215" cy="62" r="7" stroke-width="2.2"/>
+</svg>
