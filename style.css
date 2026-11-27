@@ -140,3 +140,29 @@ video.video{width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radi
 
 /* Kanien’kéha words keep their written case: capitals would alter the spelling */
 .intro h1.keep-case{text-transform:none}
+
+/* Home tiles: a grid of coloured blocks in the Ambient Rogue palette, one per part of the site */
+.tiles-wrap{max-width:72rem;margin:0 auto;padding:48px max(20px,4vw) 72px}
+.tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(170px,auto);gap:10px}
+.tile a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:100%;padding:20px;text-decoration:none;overflow:hidden;border-radius:4px;color:var(--ink);transition:filter .15s}
+.tile a:hover{color:var(--ink);filter:brightness(1.12)}
+.tile a:focus-visible{outline-offset:2px}
+.tt{position:relative;font-family:var(--display);font-size:1.7rem;line-height:1.05;text-transform:uppercase}
+.tt.keep-case{text-transform:none}
+.ts{position:relative;margin-top:6px;font-size:.95rem;line-height:1.4;opacity:.85;max-width:28ch}
+.t-ensemble{grid-column:span 2;grid-row:span 2}
+.t-ensemble a{background:#000}
+.t-ensemble img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:.75}
+.t-ensemble a::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(0,0,0,.85))}
+.t-ensemble .tt,.t-ensemble .ts{z-index:1}
+.t-ensemble .tt{font-size:2.4rem}
+.t-songs{grid-column:span 2}
+.t-songs a{background:#6E3517}
+.t-lessons a{background:var(--accent);color:#1A0E03}.t-lessons a:hover{color:#1A0E03}
+.t-about a{background:#2A2420}
+.t-kit a{background:#8A4A1F}
+.t-ideas a{background:#3A2E24}
+.t-insta{grid-column:span 2}
+.t-insta a{background:var(--surface);border:1px solid var(--line)}
+@media (max-width:820px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.t-ensemble{grid-row:span 2}}
+@media (max-width:480px){.tiles{grid-template-columns:1fr}.tile{grid-column:auto!important}.t-ensemble{grid-row:span 1;min-height:340px}}
