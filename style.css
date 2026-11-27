@@ -497,3 +497,22 @@ body{overflow-x:clip}
 .hero-deck .quote-slide blockquote{margin:0}
 .hero-deck .quote-slide blockquote p{font-size:clamp(1.3rem,1.9vw,1.65rem);line-height:1.45}
 .hero-deck .cite{margin-top:14px!important;font-size:.98rem!important;color:var(--stage-muted)!important}
+
+/* Musical coaching: the heart, mind, hands trio, then the space beyond */
+.coach-link{color:inherit;text-decoration-color:rgba(240,160,64,.7);text-underline-offset:4px}
+.coach-link:hover{color:var(--accent)}
+.coach-wrap{max-width:72rem;margin:0 auto;padding:56px max(20px,4vw) 64px;border-bottom:1px solid var(--line)}
+.coach-wrap h2{font-size:clamp(1.8rem,3vw,2.4rem);font-weight:500;margin-bottom:14px}
+.coach-lede{max-width:40rem;font-size:1.2rem;line-height:1.6;color:var(--ink)}
+.trio{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.trio li{padding:26px 24px;border-top:2px solid var(--accent);background:var(--surface);border-radius:0 0 6px 6px}
+.trio-word{display:block;font-family:var(--display);font-size:2.2rem;text-transform:uppercase;line-height:1}
+.trio-sub{display:block;color:var(--accent);margin:6px 0 14px;font-size:1rem}
+.trio p{margin:0;line-height:1.6}
+.trio .beyond{grid-column:1/-1;border-top:0;border-radius:6px;background:radial-gradient(ellipse 70% 120% at 50% 0%,#5A2C0E 0%,#2A1608 55%,var(--surface) 100%);text-align:center;padding:34px 28px}
+.trio .beyond .trio-word{color:var(--accent);margin-bottom:12px}
+.trio .beyond p{max-width:36rem;margin:0 auto;font-size:1.12rem}
+.coach-fuel{max-width:42rem;margin:32px 0 0;font-size:1.15rem;line-height:1.65}
+.quals{list-style:none;padding:0!important;display:flex;flex-wrap:wrap;gap:8px}
+.quals li{margin:0!important;padding:6px 14px;border:1px solid rgba(240,160,64,.35);border-radius:999px;font-size:.98rem}
+@media (max-width:760px){.trio{grid-template-columns:1fr}}
