@@ -114,7 +114,7 @@ p{margin:0 0 1.1em}
 .contact .insta{display:block;margin-top:18px;color:var(--muted)}
 .prose strong{color:var(--ink);font-weight:500}
 
-/* Placeholder drum head until the Ambient Rogue logo or a real photo arrives: a lit skin with a wooden rim */
-.drumhead.skin{background:
-  radial-gradient(circle at 46% 40%,#F9D9A0 0%,#F0A040 28%,#B8682E 58%,#4A2610 82%,#1A0D05 100%)}
-.drumhead.skin::before{content:"";position:absolute;inset:7%;border-radius:50%;border:1px solid rgba(255,230,190,.25)}
+/* The Ambient Rogue logo as the hero: it carries its own silver ring, so only the glow is added */
+.drumhead.logo{box-shadow:0 0 90px 24px rgba(240,140,40,.30),0 0 220px 60px rgba(184,104,46,.18)}
+.drumhead.logo::after{display:none}
+.drumhead.logo img{filter:none;object-position:50% 50%}
