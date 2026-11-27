@@ -303,3 +303,22 @@ video.video{width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radi
 .kit-intro p{max-width:40rem;font-size:1.2rem;line-height:1.65}
 .kit-intro p:first-child{font-size:1.4rem;line-height:1.5;color:var(--ink)}
 .kit-intro p:last-child{margin-bottom:0;color:var(--muted)}
+
+/* The wider collection: a west-to-east strip, one stop per region, joined by a glowing line like a route on a map */
+.collection{border-top:1px solid var(--line);background:radial-gradient(ellipse 60% 80% at 50% 100%,#2A1709 0%,var(--paper) 70%)}
+.collection-head{max-width:72rem;margin:0 auto;padding:64px max(20px,4vw) 8px}
+.collection-head h2{font-size:clamp(2rem,4vw,3rem);font-weight:500;text-transform:uppercase;margin-bottom:12px}
+.collection-head p{color:var(--muted);max-width:36rem;font-size:1.1rem}
+.map-strip{list-style:none;max-width:72rem;margin:0 auto;padding:40px max(20px,4vw) 88px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;position:relative}
+.map-strip::before{content:"";position:absolute;left:max(20px,4vw);right:max(20px,4vw);top:48px;height:2px;background:linear-gradient(to right,transparent,rgba(240,160,64,.7) 12%,rgba(240,160,64,.7) 88%,transparent)}
+.region{position:relative;padding:40px 24px 0 0}
+.region .node{position:absolute;top:2px;left:0;width:16px;height:16px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(240,160,64,.18),0 0 24px 6px rgba(240,140,40,.45)}
+.region h3{font-size:1.5rem;font-weight:500;text-transform:uppercase;line-height:1.1;margin:0 0 16px;max-width:14ch}
+.drums{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.drums li{font-family:var(--display);font-size:1.15rem;padding:6px 14px;border:1px solid rgba(240,160,64,.35);border-radius:999px;background:rgba(0,0,0,.25)}
+@media (max-width:760px){
+  .map-strip{grid-template-columns:1fr;padding-left:calc(max(20px,4vw) + 28px)}
+  .map-strip::before{left:calc(max(20px,4vw) + 7px);right:auto;top:52px;bottom:96px;width:2px;height:auto;background:linear-gradient(to bottom,rgba(240,160,64,.7),rgba(240,160,64,.7) 85%,transparent)}
+  .region{padding:10px 0 36px}
+  .region .node{left:-28px;top:14px}
+}
