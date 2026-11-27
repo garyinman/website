@@ -261,3 +261,9 @@ video.video{width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radi
 .dots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:var(--line);cursor:pointer}
 .dots button[aria-current="true"]{background:var(--accent)}
 .dots button::after{content:"";display:block;margin:-17px;width:44px;height:44px}
+/* Kit photo is light and busy: dim it and darken the lower half so the title reads */
+.tile.photo.t-kit img{opacity:.5;object-position:50% 30%}
+.tile.photo.t-kit a::after{background:linear-gradient(to top,rgba(0,0,0,.92) 0%,rgba(0,0,0,.75) 45%,rgba(0,0,0,.15) 100%)}
+.t-kit .tt,.t-kit .ts{text-shadow:0 1px 12px rgba(0,0,0,.8)}
+.tile.photo.t-kit img{opacity:.55;object-position:50% 0%}
+.tile.photo.t-kit a::after{background:linear-gradient(to right,rgba(0,0,0,.9) 0%,rgba(0,0,0,.7) 45%,rgba(0,0,0,.1) 85%),linear-gradient(to top,rgba(0,0,0,.6),transparent 60%)}
