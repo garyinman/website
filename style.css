@@ -546,3 +546,5 @@ body{overflow-x:clip}
 .fam-video[poster*="wave"]{aspect-ratio:16/9;object-fit:cover}
 .fam-video.wide{max-width:42rem;margin-top:20px;aspect-ratio:16/9}
 .inst-tiles .t-melodic{grid-row:span 1}
+.coach-art[src*="gongs"]{aspect-ratio:1}
+@media (min-width:821px){.coach-art[src*="gongs"]{width:180px;top:calc(50% + 6px)}}
