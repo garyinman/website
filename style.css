@@ -545,3 +545,4 @@ body{overflow-x:clip}
 @media (max-width:820px){.has-art .intro p.lede{max-width:none}.coach-art{margin-top:16px;object-position:center 40%}}
 .fam-video[poster*="wave"]{aspect-ratio:16/9;object-fit:cover}
 .fam-video.wide{max-width:42rem;margin-top:20px;aspect-ratio:16/9}
+.inst-tiles .t-melodic{grid-row:span 1}
