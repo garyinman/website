@@ -543,3 +543,5 @@ body{overflow-x:clip}
 .has-art .intro p.lede, .has-art .intro .lede{max-width:min(36rem,calc(100% - 300px))}
 @media (max-width:820px){.coach-art{position:static;transform:none;display:block;width:calc(100% - 40px);max-width:420px;aspect-ratio:4/3;margin:0 20px 8px}.has-art .intro .lede{max-width:none}}
 @media (max-width:820px){.has-art .intro p.lede{max-width:none}.coach-art{margin-top:16px;object-position:center 40%}}
+.fam-video[poster*="wave"]{aspect-ratio:16/9;object-fit:cover}
+.fam-video.wide{max-width:42rem;margin-top:20px;aspect-ratio:16/9}
