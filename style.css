@@ -539,3 +539,7 @@ body{overflow-x:clip}
 .head-art{position:absolute;right:max(24px,calc((100% - 1050px)/2));top:50%;transform:translateY(-50%);width:clamp(150px,19vw,240px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid rgba(240,160,64,.6);box-shadow:0 0 60px rgba(240,160,64,.18);z-index:1}
 @media (max-width:700px){.head-art{width:96px;top:auto;bottom:28px;transform:none}}
 @media (min-width:701px){.head-art{top:56%;width:clamp(150px,17vw,210px)}}
+.coach-art{position:absolute;right:max(24px,calc((100% - 1050px)/2));top:calc(50% + 10px);transform:translateY(-50%);width:clamp(180px,20vw,250px);aspect-ratio:3/4;object-fit:cover;border-radius:4px;border:1px solid rgba(240,160,64,.35);box-shadow:0 20px 60px rgba(0,0,0,.5);z-index:1}
+.has-art .intro p.lede, .has-art .intro .lede{max-width:min(36rem,calc(100% - 300px))}
+@media (max-width:820px){.coach-art{position:static;transform:none;display:block;width:calc(100% - 40px);max-width:420px;aspect-ratio:4/3;margin:0 20px 8px}.has-art .intro .lede{max-width:none}}
+@media (max-width:820px){.has-art .intro p.lede{max-width:none}.coach-art{margin-top:16px;object-position:center 40%}}
