@@ -534,3 +534,8 @@ body{overflow-x:clip}
 .kit-clip video{display:block;width:100%;border-radius:4px;border:1px solid var(--line);background:#000;aspect-ratio:16/9}
 .kit-clip p{margin:12px 0 0;color:var(--muted);font-style:italic}
 .kit-clip{width:min(1050px,calc(100% - 40px));padding:0}
+.fam-name .fam-video{max-width:16rem;margin-top:18px}
+.warm-top.has-art{position:relative}
+.head-art{position:absolute;right:max(24px,calc((100% - 1050px)/2));top:50%;transform:translateY(-50%);width:clamp(150px,19vw,240px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid rgba(240,160,64,.6);box-shadow:0 0 60px rgba(240,160,64,.18);z-index:1}
+@media (max-width:700px){.head-art{width:96px;top:auto;bottom:28px;transform:none}}
+@media (min-width:701px){.head-art{top:56%;width:clamp(150px,17vw,210px)}}
