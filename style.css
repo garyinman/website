@@ -525,3 +525,6 @@ body{overflow-x:clip}
 .trio .balance::before,.trio .balance::after{content:"";display:block;width:56px;height:2px;margin:0 auto;background:var(--accent);opacity:.7}
 .trio .balance::before{margin-bottom:22px}
 .trio .balance::after{margin-top:22px}
+.fam-name h3{margin:0}
+.fam-photo{display:block;width:100%;max-width:15rem;margin-top:18px;border-radius:4px;border:1px solid var(--line);aspect-ratio:3/4;object-fit:cover}
+@media (max-width:820px){.fam-photo{max-width:20rem}}
