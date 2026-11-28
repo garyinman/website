@@ -548,3 +548,9 @@ body{overflow-x:clip}
 .inst-tiles .t-melodic{grid-row:span 1}
 .coach-art[src*="gongs"]{aspect-ratio:1}
 @media (min-width:821px){.coach-art[src*="gongs"]{width:180px;top:calc(50% + 6px)}}
+/* Hero dots: each button is its own touch target (no overlap), with the small dot drawn in its centre */
+.hero-deck .dots{gap:0}
+.hero-deck .dots button{width:17px;height:32px;border-radius:0;background:radial-gradient(circle,rgba(255,255,255,.25) 3px,transparent 3.6px)}
+.hero-deck .dots button[aria-current="true"]{background:radial-gradient(circle,var(--accent) 3px,transparent 3.6px)}
+.hero-deck .dots button::after{display:none}
+.hero-deck .dots button:focus-visible{outline:2px solid var(--accent);outline-offset:-4px;border-radius:4px}
